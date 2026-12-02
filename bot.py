@@ -25,7 +25,7 @@ def keep_alive():
 # --- CONFIGURATION ---
 BOT_TOKEN = '8991737411:AAGzOjhZDzHbZu6LbDoimgZ1KXSShw1YudI'
 CHANNEL_URL = 'https://t.me/ck6lotterysg1132' 
-OWNER_USERNAME = 'shinelay1333' # လူကြီးမင်း၏ Telegram Username
+OWNER_USERNAME = '@shinelay1333' # လူကြီးမင်း၏ Telegram Username
 
 bot = TeleBot(BOT_TOKEN)
 
